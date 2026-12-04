@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Wiss Food – Propuesta de página web</title>
+<style>
+:root{--c1:#9a3412;--c2:#facc15;--bg:#fffbeb}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1f2937;background:var(--bg);line-height:1.6}
+.aviso{background:#111827;color:#f9fafb;font-size:13px;text-align:center;padding:8px 12px}
+.aviso b{color:var(--c2)}
+header{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 1px 8px rgba(0,0,0,.06)}
+.nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
+.logo{font-weight:800;font-size:20px;color:var(--c1)}
+.nav a.btn{font-size:14px;padding:10px 16px}
+.hero{background:linear-gradient(135deg,var(--c1),color-mix(in srgb,var(--c1) 60%,#000));color:#fff;padding:90px 20px 110px;text-align:center;position:relative;overflow:hidden}
+.hero:after{content:"🍽️";position:absolute;font-size:340px;opacity:.07;right:-40px;bottom:-90px}
+.hero h1{font-size:clamp(32px,6vw,56px);line-height:1.1;max-width:800px;margin:0 auto 16px}
+.hero p{font-size:clamp(16px,2.4vw,20px);max-width:640px;margin:0 auto 32px;opacity:.92}
+.btn{display:inline-block;background:var(--c2);color:#111827;font-weight:700;text-decoration:none;padding:15px 28px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.18);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+section{max-width:1100px;margin:auto;padding:70px 20px}
+h2{font-size:clamp(26px,4vw,36px);text-align:center;margin-bottom:10px;color:var(--c1)}
+.lead{text-align:center;color:#6b7280;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:#fff;border-radius:18px;padding:26px;box-shadow:0 4px 18px rgba(0,0,0,.06)}
+.ico{font-size:34px}
+.card h3{margin:10px 0 6px}
+.card p{color:#6b7280;font-size:15px}
+.porque{background:#fff;border-radius:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;align-items:center;padding:40px}
+.porque ul{list-style:none;display:grid;gap:12px;font-size:18px}
+.porque li{background:var(--bg);padding:12px 16px;border-radius:12px}
+.contacto{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+.contacto iframe{width:100%;height:320px;border:0;border-radius:18px}
+.dato{background:#fff;border-radius:18px;padding:28px;box-shadow:0 4px 18px rgba(0,0,0,.06)}
+.dato p{margin:10px 0}
+footer{text-align:center;padding:30px 20px;color:#6b7280;font-size:14px}
+.wa{position:fixed;right:18px;bottom:18px;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:9}
+.wa svg{width:32px;height:32px;fill:#fff}
+@media(max-width:600px){.nav a.btn{display:none}.hero{padding:60px 18px 80px}}
+</style>
+</head>
+<body>
+<div class="aviso">Propuesta de diseño preparada por <b>Fabrizio Quispe</b> para Wiss Food. No es el sitio oficial.</div>
+<header><div class="nav"><span class="logo">🍽️ Wiss Food</span><a class="btn" href="https://wa.me/51964675026?text=Hola%20Wiss%20Food%2C%20quisiera%20hacer%20un%20pedido.">Pedir / reservar por WhatsApp</a></div></header>
+<div class="hero">
+  <h1>Sabor que te hace volver</h1>
+  <p>Comida casera y platos a la carta en Los Olivos. Reserva tu mesa o pide delivery en un clic.</p>
+  <a class="btn" href="https://wa.me/51964675026?text=Hola%20Wiss%20Food%2C%20quisiera%20hacer%20un%20pedido.">Pedir / reservar por WhatsApp</a>
+</div>
+<section id="servicios">
+  <h2>Nuestros servicios</h2>
+  <p class="lead">Todo lo que necesitas en un solo lugar, en Los Olivos.</p>
+  <div class="grid"><article class="card"><span class="ico">🍛</span><h3>Menú del día</h3><p>Entrada, segundo y refresco, preparado al momento.</p></article><article class="card"><span class="ico">🥩</span><h3>Platos a la carta</h3><p>Lo mejor de nuestra cocina para compartir.</p></article><article class="card"><span class="ico">🐟</span><h3>Pescados y mariscos</h3><p>Frescos, del mercado a tu mesa.</p></article><article class="card"><span class="ico">🛵</span><h3>Delivery</h3><p>Llevamos tu pedido caliente a tu casa u oficina.</p></article><article class="card"><span class="ico">🎉</span><h3>Eventos y reservas</h3><p>Cumpleaños, reuniones y celebraciones.</p></article><article class="card"><span class="ico">🥤</span><h3>Bebidas y postres</h3><p>Jugos, chicha morada y postres caseros.</p></article></div>
+</section>
+<section>
+  <div class="porque">
+    <div><h2 style="text-align:left">¿Por qué elegir Wiss Food?</h2><p class="lead" style="text-align:left;margin:0">Clientes de Los Olivos confían en nosotros todos los días.</p></div>
+    <ul><li>✔ Ingredientes frescos</li><li>✔ Porciones generosas</li><li>✔ Atención rápida</li><li>✔ Ambiente familiar</li></ul>
+  </div>
+</section>
+<section id="contacto">
+  <h2>Encuéntranos</h2>
+  <p class="lead">Te esperamos. Escríbenos y te respondemos al toque.</p>
+  <div class="contacto">
+    <div class="dato">
+      <h3>Wiss Food</h3>
+      <p>📍 Jr. Turquesas 1366, Los Olivos</p>
+      <p>📞 964 675 026</p>
+      <p>🕘 Lunes a sábado (horario por confirmar)</p>
+      <p style="margin-top:20px"><a class="btn" href="https://wa.me/51964675026?text=Hola%20Wiss%20Food%2C%20quisiera%20hacer%20un%20pedido.">Pedir / reservar por WhatsApp</a></p>
+    </div>
+    <iframe loading="lazy" src="https://maps.google.com/maps?q=Jr.%20Turquesas%201366%2C%20Los%20Olivos%2C%20Lima%2C%20Per%C3%BA&output=embed" title="Mapa"></iframe>
+  </div>
+</section>
+<footer>© 2026 Wiss Food · Diseño web por Fabrizio Quispe</footer>
+<a class="wa" href="https://wa.me/51964675026?text=Hola%20Wiss%20Food%2C%20quisiera%20hacer%20un%20pedido." aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9 1 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.3z"/></svg></a>
+</body>
+</html>
